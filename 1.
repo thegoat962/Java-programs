@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String n = sc.nextLine();
+        //System.out.println(n);
+        int i = 0;
+        while(i< n.length()){
+            System.out.println(n.charAt(i));
+            i +=1;
+        }
+        
+        
+    }
+}
