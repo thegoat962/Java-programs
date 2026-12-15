@@ -1,0 +1,11 @@
+class Main {
+    public static void main(String[] args) {
+        String S = "hello hello";
+        int l = (S.length()-1);
+        int i = 0;
+        while(l>=i){
+            System.out.print(S.charAt(l));
+            l--;
+        }
+    }
+}
