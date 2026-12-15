@@ -1,0 +1,10 @@
+class Main {
+    public static void main(String[] args) {
+        String S = "hello hello";
+        String R = "";
+        for(char ch: S.toCharArray()){
+            R = ch + R;
+        }
+        System.out.println(R);
+    }
+}
