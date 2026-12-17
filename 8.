@@ -1,0 +1,16 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+     Scanner sc = new Scanner(System.in);
+       String S = sc.nextLine();
+        int i = 0;
+       while(i < S.length()){
+          int ch = S.charAt(i);
+          if(ch >= 97 && ch <= 122){
+             ch = ch - 32;
+          }
+          System.out.print((char)ch);
+          i = i+1;
+          }
+       }
+    }
