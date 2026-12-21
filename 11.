@@ -1,0 +1,29 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+        String S = sc.nextLine();
+      int l = S.length();
+        int i = 0;
+        int sum = 0;
+      int tot = 0;
+        while(i < l){
+            int a = S.charAt(i);
+          if(a >=48 && a<=57){
+            sum = sum + a - 48;
+          }
+          else{
+            tot = tot + 1;
+          }
+          i+=1;
+        }
+        //System.out.println("String: "+S);
+        //System.out.println("Sum: "+sum);
+      if(tot ==0){
+        System.out.println("The string contains only digits");
+      }
+      else{
+        System.out.println("Not only digits");
+      }
+    }
+}
