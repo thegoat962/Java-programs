@@ -1,0 +1,23 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+        String S = sc.nextLine();
+      int l = S.length();
+        int i = 0;
+        boolean f = true;
+        while(i < l && f == true){
+            char a = S.charAt(i);
+          if(a <'0' || a>'9'){
+            f = false;
+          }
+          i+=1;
+        }
+      if(f == true){
+        System.out.println("The string contains only digits");
+      }
+      else{
+        System.out.println("Not only digits");
+      }
+    }
+}
