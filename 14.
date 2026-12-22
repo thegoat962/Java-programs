@@ -1,0 +1,19 @@
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        int[] S = new int[256];
+        S['A']++;
+        S['a']++;
+        S['C']++;
+        S['z']++;
+        int i = 0;
+        while(i<256){
+            if(S[i]>0){
+                System.out.println(i+" "+S[i]);
+            }
+            i = i + 1;
+        }
+         
+    }
+}
