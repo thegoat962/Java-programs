@@ -1,0 +1,29 @@
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine();
+        String result = "";
+        boolean space = false;
+
+        for (int i = 0; i < str.length(); i++) {
+
+            char ch = str.charAt(i);
+
+            if (ch == ' ') {
+                if (space == false) {
+                    result = result + ch;
+                    space = true;
+                }
+            }
+            else {
+                result = result + ch;
+                space = false;
+            }
+        }
+
+        System.out.println(result);
+    }
+}
